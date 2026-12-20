@@ -12,9 +12,11 @@ I'm currently developing my knowledge and practical skills in:
 - Content Creation and Copywriting
 
 My Learning Journey
+
 This repository documents my learning progress, practical exercises, projects and discoveries as I develop my digital skills.
 
 My Goal
+
 To continuously learn, gain practical experience, solve problems and build valuable skills that contribute to professional growth.
 
 Thank you for visiting my portfolio!
